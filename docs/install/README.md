@@ -12,16 +12,18 @@ The same file installs on Claude, ChatGPT, and Grok. Pick whichever assistant yo
 2. If the link does not work for you, open https://github.com/Project-Archie/rotary-archie/releases/latest instead, scroll down to the heading **Assets**, and click `rotary-archie.zip`.
 3. Leave the file zipped. A zip file is one compressed file. Do not open it, and do not unzip it. Every assistant below wants the zip exactly as you downloaded it.
 
-If you use the Claude desktop app on a Mac or a Windows PC, download `rotary-archie-v2026.1.4.skill` from the **Assets** list on that release page instead. You install it by double-clicking it. See claude.md.
+If you use the Claude desktop app on a Mac or a Windows PC, download `rotary-archie-v2026.1.4.skill` from the **Assets** list on that release page instead. You install it by double-clicking it. See assistants.md.
 
 ## Pick your assistant
 
-| Assistant | Works on these plans | Guide |
-| --- | --- | --- |
-| Claude | Every plan, including Free | claude.md |
-| ChatGPT | Plus, and work and school workspaces. Archie answers in Work mode only. Not available on Free. | chatgpt.md |
-| Grok | SuperGrok and SuperGrok Heavy | grok.md |
-| A command-line agent | Claude Code, Codex, Gemini CLI, Grok Build | cli.md |
+Every assistant installs Archie the same way: download the zip, upload it as a skill, and ask "What version of Archie are you?" in a new conversation. The steps for each one are in assistants.md.
+
+| Assistant | Works on these plans |
+| --- | --- |
+| Claude | Every plan, including Free |
+| ChatGPT | Plus, Business, Enterprise, Edu, and Healthcare. Archie answers in Work mode only. Not available on Free. |
+| Grok | SuperGrok and SuperGrok Heavy |
+| A command-line agent | Claude Code, Codex, Gemini CLI, Grok Build; see cli.md |
 
 Claude Code users have a shorter path: Archie installs as a plugin with two commands and updates with one. See the plugin section at the top of cli.md.
 

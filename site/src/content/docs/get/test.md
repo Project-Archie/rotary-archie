@@ -2,7 +2,7 @@
 title: "Test your setup"
 ---
 
-Six checks, one message each. Ask them in a fresh conversation, in any order, and compare what you get against the expected result below each one. If a check fails, look at the Troubleshooting section of the install guide you followed, which is [Install on Claude](/rotary-archie/get/claude/), [Install on ChatGPT](/rotary-archie/get/chatgpt/), [Install on Grok](/rotary-archie/get/grok/), or [Install in a command-line agent](/rotary-archie/get/cli/).
+Six checks, one message each. Ask them in a fresh conversation, in any order, and compare what you get against the expected result below each one. If a check fails, look at the Troubleshooting section of the install guide you followed, which is [Install Archie](/rotary-archie/get/install/) or [Install in a command-line agent](/rotary-archie/get/cli/).
 
 One thing to know first: on its own, the skill switches on when your question is about Rotary policy, governance, or district work. A general question (say, how fast people run a 5K) may get a normal answer from your assistant with no citations, because Archie was never called. If you want every message handled by Archie, put the skill inside a Project (see [Optional: give Archie memory](/rotary-archie/use/memory/)).
 

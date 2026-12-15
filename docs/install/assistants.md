@@ -1,0 +1,91 @@
+# Install Archie
+
+Archie is a skill: one file, `rotary-archie.zip`, that you add to the AI assistant you already use. It installs the same way on Claude, ChatGPT, and Grok, and setup takes about five minutes. If you run an AI agent in a terminal window instead, see cli.md.
+
+## Every assistant, three steps
+
+1. **Download the file.** Click https://github.com/Project-Archie/rotary-archie/releases/latest/download/rotary-archie.zip. Your browser saves `rotary-archie.zip` to your Downloads folder, and the link always gives you the newest version. Leave the file zipped: do not open it or unzip it.
+2. **Upload it as a skill.** Open your assistant's skills settings and upload the zip. Your assistant's section below shows exactly where to click.
+3. **Check that it loaded.** Start a new conversation and ask "What version of Archie are you?" Archie answers with a version number and a date. Compare them with the version on the Archie website home page (https://project-archie.github.io/rotary-archie/).
+
+If the download link does not work for you, open https://github.com/Project-Archie/rotary-archie/releases/latest, scroll down to the heading **Assets**, and click `rotary-archie.zip`.
+
+| Assistant | Plans that can add skills | Where you upload | Watch for |
+| --- | --- | --- | --- |
+| Claude | Every plan, including Free | **Customize**, then **Skills** | Turn on **Create and edit files** first |
+| ChatGPT | Plus, Business, Enterprise, Edu, and Healthcare. Not Free | **Plugins**, then **Skills** | Archie answers only in **Work** mode |
+| Grok | SuperGrok and SuperGrok Heavy | **Plugins**, then **Skills** | Grok may ask for your birth year |
+
+## Claude
+
+Works on every Claude plan: Free, Pro, Max, Ultra, Team, and Enterprise.
+
+1. Open https://claude.ai in your web browser and sign in.
+2. Click your name at the bottom left, then **Settings**. In the settings list, click **Capabilities**, and make sure **Create and edit files** is switched on. Skills need it.
+3. Close Settings. In the left sidebar, click **Customize**, then the **Skills** tab.
+4. Click **Add** in the upper right, then **Upload skill**.
+5. Drag `rotary-archie.zip` onto the box that says **Drag and drop skill files here, or browse**, or click **browse** and choose the file. Click **Upload**. A short security scan runs first.
+6. If you installed Archie before, Claude asks **Replace "rotary-archie" skill?** Click **Upload and replace**.
+7. Confirm **rotary-archie** appears in your skills list.
+
+If Claude answers a Rotary question without Archie, type `/` in the message box and choose **rotary-archie**.
+
+## ChatGPT
+
+Works on ChatGPT Plus and on work and school workspaces (Business, Enterprise, Edu, and Healthcare). ChatGPT Free cannot add skills; use Claude's free plan with the same file instead. Go and Pro have not been tested.
+
+1. Sign in at https://chatgpt.com. If you have both a personal and a work login, check that the account you want shows at the bottom left.
+2. In the left sidebar, click **Plugins**, then the **Skills** tab at the top.
+3. Click **Add** at the top right, then **Upload from your computer**.
+4. Drag `rotary-archie.zip` onto the **Upload a skill** dialog, or click it and choose the file. When it says **Skill uploaded**, click **Done**.
+5. If you installed Archie before, click **Replace existing**.
+6. Confirm **Rotary Archie** appears under **Installed**. On a work workspace, leave it personal; do not share it to your workspace unless your administrator asks.
+
+**Use Work mode.** At the top of a new conversation, ChatGPT shows a toggle with **Chat** and **Work**. Switch it to **Work** before you ask a Rotary question. In our tests, ChatGPT used Archie only in Work mode; in Chat mode it answered from the web, with no citation, and got a Rotary rule wrong. To call Archie directly, type `/` while in Work mode and choose **Rotary Archie** under **Skills**. Even in Work mode, ChatGPT may add a web source beside Archie's answer. Trust an answer when it names a Rotary document and section.
+
+## Grok
+
+Works on SuperGrok and SuperGrok Heavy. The free tier cannot add skills. The steps use grok.com in a web browser on a computer, because downloading a file and finding it again is simpler there than on a phone.
+
+1. Go to https://grok.com and sign in.
+2. In the left sidebar, click **Plugins** (near the bottom), then the **Skills** tab.
+3. Click **New Skill** in the upper right, then **Upload skill file**.
+4. Drag `rotary-archie.zip` onto the box that says **Drop a .zip, .skill, or .md file here**, or click the box and choose the file.
+5. Confirm **rotary-archie** shows in your Personal list.
+6. The first time you chat, Grok may ask you to confirm your birth year. Enter it and continue.
+
+To update later, click the **...** next to rotary-archie, choose **Delete** (there is no confirmation step), then upload the new zip the same way.
+
+## Test it
+
+Start a new conversation (on ChatGPT, in **Work** mode) and ask:
+
+> Can a club exempt members from attendance under the Rule of 85?
+
+You should get a short answer in prose with a citation to a specific document and section, and a confidence marker (✅ Directly supported, ⚠️ Inferred, or ❌ Not found). Then ask:
+
+> What version of Archie are you?
+
+Archie should answer with a version number and a date. If it does not name a version, the skill did not load; see Troubleshooting. For a fuller check, see ../testing-your-setup.md.
+
+## Troubleshooting
+
+**The upload was rejected.** The most common cause is an unzipped file. If your Downloads folder holds a `rotary-archie` folder rather than a `rotary-archie.zip` file, your browser unzipped it on arrival. Download the zip again and do not open it. On a Mac, you can stop Safari from unzipping downloads by opening Safari's **Settings**, clicking **General**, and unticking **Open "safe" files after downloading**.
+
+**You cannot find Skills.** On Claude, skills need **Create and edit files** switched on (Settings, then Capabilities); turn it on and reload the page. On ChatGPT Free, the Skills tab says "Skills aren't available for this account." On Grok, skills appear only on a SuperGrok plan; after a subscription change, sign out and back in. On a work or school account, your administrator may have turned skills off, so ask them to enable it.
+
+**Archie answers, but with no citations or confidence markers.** A skill loads when a conversation begins, so a chat that was already open will not pick it up. Start a brand new conversation (on ChatGPT, check the toggle says **Work**) and ask again, or type `/` and choose Archie from the list. If a fresh conversation still gives plain answers, open your assistant's skills list and confirm Archie is listed and switched on. If none of this works, see tier-1-use.md.
+
+## Other ways to install
+
+These are optional. The zip upload above works for everyone.
+
+**Claude desktop app.** Download `rotary-archie-v2026.1.4.skill` from the **Assets** list on the release page (https://github.com/Project-Archie/rotary-archie/releases/latest) and double-click it. Claude Desktop installs it directly.
+
+**Claude paid plans: add Archie from GitHub.** On Pro, Max, Ultra, Team, or Enterprise, Claude can add Archie straight from its GitHub page. Click **Customize**, then the **Plugins** tab, then **Add**, then **Add marketplace**. Choose **Add from a repository**, type `Project-Archie/rotary-archie`, pick the result named rotary-archie, and click **Sync**. On the **Archie** row, click **Add**. Updates do not arrive by themselves on this route (pending test)<!-- PT-2 -->: to look for a new version, click **Add**, then **Manage marketplaces**, open the menu beside rotary-archie, and choose **Check for updates**. The option may be missing in the Windows desktop app (pending test)<!-- PT-7 -->; if you do not see it, use the zip upload.
+
+**Command-line agents.** Claude Code, Codex, Gemini CLI, and Grok Build install Archie with one command. See cli.md.
+
+## How updates arrive
+
+New versions are posted at https://github.com/Project-Archie/rotary-archie/releases/latest. To update, download the new `rotary-archie.zip` and upload it the same way you did here, replacing the old one. Your Zone coordinator also announces each new version. To be notified by GitHub, open that page, click **Watch**, choose **Custom**, and tick **Releases**.

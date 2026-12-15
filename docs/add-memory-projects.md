@@ -30,7 +30,7 @@ Which set of steps you follow depends on whether the skill loads for you. Both e
 
 ### If the skill loads for you
 
-1. Install the skill first, following install/chatgpt.md.
+1. Install the skill first, following install/assistants.md.
 2. In ChatGPT, find the **Projects** heading in the left sidebar.
 3. Click the **+** next to that heading to create a project, and give it a name.
 4. Open `instructions/chatgpt-project.md` and copy the text between the two horizontal dividers.
@@ -42,7 +42,7 @@ The Rotary documents are already inside the skill, so there is nothing else to u
 
 ### If the skill will not load for you
 
-Use this if your plan will not take the skill, or your install failed. The Project has to carry everything itself, including the Rotary documents. It needs ChatGPT Go, Plus, or a higher plan: Archie has eight documents, and OpenAI allows five files in a Free project (25 on Go and Plus). On ChatGPT Free, use Claude's free plan instead; see install/claude.md. This is also what to use now that the public Archie GPT is ending (it stops working on December 11, 2026).
+Use this if your plan will not take the skill, or your install failed. The Project has to carry everything itself, including the Rotary documents. It needs ChatGPT Go, Plus, or a higher plan: Archie has eight documents, and OpenAI allows five files in a Free project (25 on Go and Plus). On ChatGPT Free, use Claude's free plan instead; see install/assistants.md. This is also what to use now that the public Archie GPT is ending (it stops working on December 11, 2026).
 
 1. In ChatGPT, find the **Projects** heading in the left sidebar.
 2. Click the **+** next to that heading to create a project, and give it a name.

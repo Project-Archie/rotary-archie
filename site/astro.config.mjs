@@ -4,6 +4,12 @@ import starlight from '@astrojs/starlight';
 import starlightLinksValidator from 'starlight-links-validator';
 
 export default defineConfig({
+  // One install guide since 2026-12-14; the old per-assistant addresses land on its sections.
+  redirects: {
+    '/get/claude': '/rotary-archie/get/install/#claude',
+    '/get/chatgpt': '/rotary-archie/get/install/#chatgpt',
+    '/get/grok': '/rotary-archie/get/install/#grok',
+  },
   site: 'https://project-archie.github.io',
   base: '/rotary-archie',
   integrations: [
@@ -19,7 +25,7 @@ export default defineConfig({
       plugins: [starlightLinksValidator({ exclude: ['/rotary-archie/'] })],
       sidebar: [
         'start-here',
-        { label: 'Get Archie', items: ['get/claude', 'get/chatgpt', 'get/grok', 'get/cli', 'get/no-assistant', 'get/test', 'get/update'] },
+        { label: 'Get Archie', items: ['get/install', 'get/cli', 'get/no-assistant', 'get/test', 'get/update'] },
         { label: 'Use Archie', items: ['use/prompts', 'use/prompts/basic', 'use/prompts/intermediate', 'use/prompts/strategic', 'use/answers', 'use/memory'] },
         'customize',
         'companions',

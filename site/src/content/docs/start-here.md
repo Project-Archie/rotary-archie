@@ -17,9 +17,9 @@ No. Archie's files are stored on GitHub, a free site where software projects kee
 
 ## How installing works
 
-1. Pick your assistant on the [home page](/rotary-archie/).
+1. Pick your assistant: Claude, ChatGPT, or Grok.
 2. Download one file, `rotary-archie.zip`. A zip file is one compressed file. Leave it as downloaded: do not open it or unzip it.
-3. Upload it in your assistant's settings. Each install page shows exactly where to click.
+3. Upload it in your assistant's settings. The [install guide](/rotary-archie/get/install/) shows exactly where to click for each assistant.
 4. Ask a test question to make sure it works.
 
 The whole thing takes about five minutes. When a new version comes out, you download the new file and upload it the same way.

@@ -22,19 +22,13 @@ A skill loads when a conversation begins. A chat that was already open when you 
 - **Claude:** click **Customize**, then the **Skills** tab. **rotary-archie** should be in the list and switched on.
 - **ChatGPT:** click **Plugins**, then the **Skills** tab. **Rotary Archie** should be under **Installed**.
 
-If it is missing, install it again. Start with the guide for your assistant:
-
-- Claude: [Install on Claude](/rotary-archie/get/claude/)
-- ChatGPT: [Install on ChatGPT](/rotary-archie/get/chatgpt/)
-- Grok: [Install on Grok](/rotary-archie/get/grok/)
-
-The overview and the download link are in [Start here](/rotary-archie/start-here/).
+If it is missing, install it again by following [Install Archie](/rotary-archie/get/install/).
 
 ## If you use ChatGPT Free
 
 ChatGPT Free cannot add skills. The Skills tab says "Skills aren't available for this account."
 
-The way forward is Claude's free plan. It takes the same file, and setup takes about five minutes. Follow [Install on Claude](/rotary-archie/get/claude/).
+The way forward is Claude's free plan. It takes the same file, and setup takes about five minutes. Follow the Claude section of [Install Archie](/rotary-archie/get/install/).
 
 A ChatGPT Project is not a route on Free. A Project is a workspace that holds instructions and files, and Archie needs eight Rotary documents in it. OpenAI allows five files in a Free project.
 

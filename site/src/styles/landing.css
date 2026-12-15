@@ -367,3 +367,43 @@ html.motion .hl.run::after { transform: scaleX(1); transition: transform var(--d
   .stage::before, .spot::before { display: none; }
   .choice input:checked + label { outline: 3px solid Highlight; }
 }
+
+/* Four-band home (Jason, 2026-12-14): install flow and assistant cards, help columns, single-column hero and proof, slim footer. */
+.get .install { background: var(--surface); box-shadow: var(--card); border-radius: var(--radius-lg); padding: 32px; display: grid; gap: 24px; max-width: 760px; margin-inline: auto; width: 100%; }
+.get .install ol { margin: 0; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 16px; }
+.get .install ol li { counter-increment: s; display: grid; grid-template-columns: 32px minmax(0,1fr); gap: 12px; align-items: start; font-size: 1.0625rem; }
+.get .install ol li::before { content: counter(s); width: 32px; height: 32px; display: grid; place-items: center; border-radius: var(--radius-sm); background: var(--sunken); color: var(--text-strong); font-weight: 800; }
+.get .install b { color: var(--text-strong); }
+.get .install q { font-family: var(--serif); color: var(--text-strong); }
+.where { list-style: none; margin: 0 auto; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; max-width: 1000px; width: 100%; }
+.where li { background: var(--surface); box-shadow: var(--card); border-radius: var(--radius-lg); padding: 24px; display: grid; gap: 10px; align-content: start; }
+.where h3 { font-size: 1.25rem; }
+.where dl { display: grid; gap: 8px; margin: 0; }
+.where dt { font-size: .8125rem; font-weight: 700; text-transform: none; color: var(--text-strong); }
+.where dd { margin: 0; font-size: .9375rem; }
+.where a { font-weight: 600; font-size: .9375rem; }
+.get .other { text-align: center; color: var(--on-note); font-size: 1rem; }
+.get .other a { color: inherit; font-weight: 700; }
+/* four-band: compact helps */
+.jobs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 32px; }
+.jobs li { border-top: 3px solid var(--mark); padding-top: 16px; display: grid; gap: 8px; align-content: start; }
+.jobs h3 { font-size: 1.1875rem; }
+.jobs q { font-family: var(--serif); font-size: 1.0625rem; color: var(--text-strong); }
+.solo { max-width: 760px; margin-inline: auto; width: 100%; display: grid; gap: 24px; }
+.solo .docs { font-size: 1rem; }
+.solo .docs a { font-weight: 600; }
+.stage.one .wrap { grid-template-columns: minmax(0,1fr); padding-block: 96px 104px; }
+.stage.one .stage-copy { justify-items: center; text-align: center; }
+.stage.one h1 { max-width: 18ch; }
+.stage.one .lede { max-width: 48ch; }
+.foot.slim .wrap { grid-template-columns: minmax(0,1fr) auto; align-items: center; padding-block: 40px 32px; }
+.foot.slim nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
+.foot.slim .legal { grid-column: 1 / -1; }
+.vline { font-size: .9375rem; text-align: center; color: var(--on-note); }
+@media (max-width: 960px) {
+  .where, .jobs { grid-template-columns: minmax(0,1fr); }
+  .stage.one .wrap { padding-block: 56px 64px; }
+  .foot.slim .wrap { grid-template-columns: minmax(0,1fr); }
+}
+@media (min-width: 640px) and (max-width: 960px) { .jobs { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 480px) { .get .install, .where li { padding: 20px; } }

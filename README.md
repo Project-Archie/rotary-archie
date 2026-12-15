@@ -32,13 +32,13 @@ Restart Claude Code afterwards. Update later with `/plugin marketplace update pr
 
 ## Install Archie
 
-Download the newest zip by clicking [this link](https://github.com/Project-Archie/rotary-archie/releases/latest/download/rotary-archie.zip). Your browser saves `rotary-archie.zip`. If the link does not work, open the [latest release](https://github.com/Project-Archie/rotary-archie/releases/latest) and click `rotary-archie.zip` under **Assets**. Then follow the guide for your assistant. Claude desktop app users can double-click `rotary-archie-v2026.1.4.skill` from the same **Assets** list.
+Download the newest zip by clicking [this link](https://github.com/Project-Archie/rotary-archie/releases/latest/download/rotary-archie.zip). Your browser saves `rotary-archie.zip`. If the link does not work, open the [latest release](https://github.com/Project-Archie/rotary-archie/releases/latest) and click `rotary-archie.zip` under **Assets**. Every assistant installs it the same way: upload the zip as a skill, then ask "What version of Archie are you?" in a new conversation. [docs/install/assistants.md](docs/install/assistants.md) has the steps for each one. Claude desktop app users can double-click `rotary-archie-v2026.1.4.skill` from the same **Assets** list.
 
 | Assistant | Plans that support skills | Guide |
 |---|---|---|
-| Claude | Every plan, including Free. Paid plans can also add Archie from GitHub | [docs/install/claude.md](docs/install/claude.md) |
-| ChatGPT | Plus, and work and school workspaces. Archie answers in Work mode only. Not available on Free | [docs/install/chatgpt.md](docs/install/chatgpt.md) |
-| Grok | SuperGrok, SuperGrok Heavy | [docs/install/grok.md](docs/install/grok.md) |
+| Claude | Every plan, including Free. Paid plans can also add Archie from GitHub | [docs/install/assistants.md](docs/install/assistants.md) |
+| ChatGPT | Plus, Business, Enterprise, Edu, Healthcare. Archie answers in Work mode only. Not available on Free | [docs/install/assistants.md](docs/install/assistants.md) |
+| Grok | SuperGrok, SuperGrok Heavy | [docs/install/assistants.md](docs/install/assistants.md) |
 | Command-line agents (Claude Code, Codex, Gemini CLI, Grok Build) | `npx skills add Project-Archie/rotary-archie` | [docs/install/cli.md](docs/install/cli.md) |
 
 The public Archie GPT stops working on December 11, 2026, when OpenAI ends Custom GPTs. If the skill will not load for you, for example on ChatGPT Free, use Claude's free plan with the same file. On ChatGPT Go, Plus or higher you can also set up a ChatGPT Project with pasted instructions and the eight Rotary documents uploaded by hand (a Free project holds only five files). See [docs/add-memory-projects.md](docs/add-memory-projects.md).
