@@ -27,7 +27,7 @@ Every assistant installs Archie the same way: download the zip, upload it as a s
 
 Claude Code users have a shorter path: Archie installs as a plugin with two commands and updates with one. See the plugin section at the top of cli.md.
 
-Companion skills ship beside Archie. The first is `rotary-brand-voice`, which covers how Rotary content sounds and looks (voice, names, fonts, colors, logos, lockups) and never answers policy. Its packages sit on the same release page as Archie's: `rotary-brand-voice.zip` for the Claude, ChatGPT, and Grok upload dialogs and `rotary-brand-voice-v0.2.4.skill` for Claude Desktop. Install it the same way you installed Archie. Claude Code users run `/plugin install rotary-brand-voice@project-archie` instead.
+Companion skills ship beside Archie. The first is `rotary-brand-voice`, which covers how Rotary content sounds and looks (voice, names, fonts, colors, logos, lockups) and never answers policy. Its packages sit on the same release page as Archie's: `rotary-brand-voice.zip` for the Claude, ChatGPT, and Grok upload dialogs and `rotary-brand-voice-v0.2.5.skill` for Claude Desktop. Install it the same way you installed Archie. Claude Code users run `/plugin install rotary-brand-voice@project-archie` instead.
 
 If the skill will not load for you, for example on ChatGPT Free, use Claude's free plan with the same file. On ChatGPT Go, Plus, or higher you can also set up a ChatGPT Project and upload the eight Rotary documents by hand (a Free project holds only five files). That is described in ../add-memory-projects.md. The public Archie GPT stops working on December 11, 2026, so do not rely on it. The Archie website has a page for this: https://project-archie.github.io/rotary-archie/get/no-assistant/
 

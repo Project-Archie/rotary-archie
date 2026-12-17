@@ -4,6 +4,14 @@ All notable changes to Project Archie. Rotary years run 1 July to 30 June.
 
 Version format: `ROTARY-YEAR.MAJOR.MINOR`. The first number is the Rotary year of the bundled governing documents. MAJOR increases when one of the seven critical governance rules changes; MINOR covers everything else.
 
+## [Rotary Brand Voice 0.2.5] - 2026-12-16
+
+Archie itself is unchanged at 2026.1.4.
+
+### Fixed
+- Rotary Brand Voice's description is now under the 1,024-character limit, so Claude shows it in full instead of cutting it off. What the skill does is unchanged.
+- The Claude Code plugin files no longer carry a `$schema` field, which Claude Code flagged with a warning on sync.
+
 ## [2026.1.4] - 2026-11-22
 
 ### Changed

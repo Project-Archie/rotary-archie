@@ -1,29 +1,25 @@
 ---
 name: rotary-brand-voice
 description: >
-  Voice, tone, naming, and visual identity for Rotary content produced by
-  clubs, districts, and zones. Triggers on any request to write, draft, edit,
-  rewrite, review, translate, or design Rotary material: club and district
-  newsletters, governor monthly letters, social and Facebook posts, flyers,
-  posters, slides and presentation decks, conference and event collateral,
-  invitations, club and district websites, email, speeches and remarks, press
-  releases, member recruitment and retention copy, award and recognition text,
-  and design specs covering colors and hex values, typefaces and font
-  substitutes, logo and signature lockup choices, imagery direction, type
-  sizes, and depictions of Rotary's areas of focus. Trigger on Rotary content
-  even when the request never mentions branding, voice, fonts, or design, and
-  on casual phrasings such as "make it sound like Rotary," "clean this up," or
-  "what colors should we use." Do NOT use for Rotary policy or governance
-  questions (RI Bylaws, Code of Policies, club constitution, grant rules,
-  youth protection, district procedure), which belong to the rotary-archie
-  skill. Do NOT use for content unrelated to Rotary. Worksheets, handouts,
-  feedback forms and compilations, reports, memos, meeting notes, session specs,
-  and trackers follow the document standard (brand marks, document formatting,
-  plain voice), not the full marketing standard.
+  Voice, tone, naming, and visual identity for Rotary content from clubs,
+  districts, and zones. Use for any request to write, draft, edit, rewrite,
+  review, translate, or design Rotary material: newsletters, governor letters,
+  social posts, flyers, posters, slide decks, event collateral,
+  invitations, websites, email, speeches, press releases, recruitment and
+  retention copy, award text, and design specs (colors and hex values, fonts,
+  logo and lockup choices, imagery, type sizes, areas of focus). Trigger even
+  when branding or design goes unmentioned,
+  and on casual asks like "make it sound like Rotary," "clean this up," or
+  "what colors should we use." Worksheets, handouts, feedback forms, reports,
+  memos, meeting notes, session specs, and trackers get the document standard,
+  not the marketing standard.
+  Do NOT use for Rotary policy or governance (RI Bylaws, Code of Policies, club
+  constitution, grant rules, youth protection, district procedure); that is
+  rotary-archie. Do NOT use for non-Rotary content.
 metadata:
   status: draft
-  version: 0.2.4
-  last-updated: 2026-09-06
+  version: 0.2.5
+  last-updated: 2026-12-16
 ---
 # Rotary Brand Voice and Visual Identity
 
