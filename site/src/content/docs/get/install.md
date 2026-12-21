@@ -34,8 +34,8 @@ Archie's GitHub page doubles as a plugin marketplace: a list of add-ons that Cla
 
 1. Open https://claude.ai/customize/plugins and sign in, or open the Claude desktop app and click **Customize**, then **Plugins**.
 2. Click **Add**, then **Add marketplace**, then **Add from a repository**.
-3. Type `Project-Archie/rotary-archie`, pick the result named rotary-archie if a list appears, and click **Sync**. Two add-ons appear: Archie and Rotary Brand Voice.
-4. On the **Archie** row, click **Add**. Rotary Brand Voice is optional. It helps with Rotary writing and design.
+3. Type `Project-Archie/rotary-archie`, pick the result named rotary-archie if a list appears, and click **Sync**. Three add-ons appear: Archie, Rotary Brand Voice and Archie Companion Builder (beta).
+4. On the **Archie** row, click **Add**. Rotary Brand Voice is optional. It helps with Rotary writing and design. Archie Companion Builder is a beta for district leaders: it helps you build your own private companion skill from your district's documents.
 5. Start a new conversation and ask "What version of Archie are you?" Archie answers with a version number and a date.
 
 Archie is now on your Claude account, so it also works in the Claude app on your phone.

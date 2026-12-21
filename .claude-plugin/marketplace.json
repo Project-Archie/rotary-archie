@@ -33,6 +33,26 @@
       "keywords": ["rotary"],
       "category": "rotary",
       "skills": ["./skills/rotary-brand-voice"]
+    },
+    {
+      "name": "archie-companion-builder",
+      "displayName": "Archie Companion Builder (beta)",
+      "source": "./plugins/archie-companion-builder",
+      "description": "Beta. Helps a district leader build a private companion skill from the district's own documents, to work beside Archie.",
+      "author": {
+        "name": "Project Archie",
+        "email": "archie4rotary@gmail.com"
+      },
+      "homepage": "https://github.com/Project-Archie/rotary-archie",
+      "repository": "https://github.com/Project-Archie/rotary-archie",
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "rotary"
+      ],
+      "category": "rotary",
+      "skills": [
+        "./skills/archie-companion-builder"
+      ]
     }
   ]
 }

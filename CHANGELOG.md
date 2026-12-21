@@ -4,6 +4,13 @@ All notable changes to Project Archie. Rotary years run 1 July to 30 June.
 
 Version format: `ROTARY-YEAR.MAJOR.MINOR`. The first number is the Rotary year of the bundled governing documents. MAJOR increases when one of the seven critical governance rules changes; MINOR covers everything else.
 
+## [Archie Companion Builder 0.1.0 (beta)] - 2026-12-21
+
+Archie itself is unchanged at 2026.1.4.
+
+### Added
+- Archie Companion Builder (beta), a new add-on in the marketplace. It helps a district leader build a separate, private companion skill that holds the district's own bylaws, manuals and policies, copied word for word, and works beside Archie. The builder is not the companion; what it builds stays on the leader's own account. This beta builds district companions only. Club companions are planned.
+
 ## [Website and install guides] - 2026-12-21
 
 Archie itself is unchanged at 2026.1.4.

@@ -1,0 +1,15 @@
+{
+  "name": "archie-companion-builder",
+  "version": "0.1.0",
+  "description": "Beta. Builds a district companion, a separate private skill (rotary-dXXXX) that holds a Rotary district's own bylaws, manuals and policies word for word and works beside Rotary Archie. This skill is only the builder. Use when a district leader says \"build my district companion\", wants Archie to know their district's documents, or wants to add or replace a document in a companion they built. Not for answering Rotary or district policy questions.",
+  "author": {
+    "name": "Project Archie",
+    "email": "archie4rotary@gmail.com"
+  },
+  "homepage": "https://github.com/Project-Archie/rotary-archie",
+  "repository": "https://github.com/Project-Archie/rotary-archie",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "rotary"
+  ]
+}
