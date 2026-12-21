@@ -4,6 +4,16 @@ All notable changes to Project Archie. Rotary years run 1 July to 30 June.
 
 Version format: `ROTARY-YEAR.MAJOR.MINOR`. The first number is the Rotary year of the bundled governing documents. MAJOR increases when one of the seven critical governance rules changes; MINOR covers everything else.
 
+## [Rotary Design System 0.1.0 and Rotary Brand Voice 0.2.6] - 2026-12-21
+
+Archie itself is unchanged at 2026.1.4.
+
+### Added
+- Rotary Design System, a new add-on in the marketplace. It builds web pages, slide decks and documents in Rotary's look: the 26 Brand Center colors as ready-to-use tokens, the free Rotary fonts (Open Sans, Arial and Georgia), and six page sections such as a header, a stats band and an areas of focus grid. It never draws a Rotary logo or mark; it leaves a labeled space for your official club, district or zone logo file instead.
+
+### Changed
+- Rotary Brand Voice 0.2.6 keeps the words and hands layout and design builds to Rotary Design System when both are installed.
+
 ## [Archie Companion Builder 0.1.0 (beta)] - 2026-12-21
 
 Archie itself is unchanged at 2026.1.4.

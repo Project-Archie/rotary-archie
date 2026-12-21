@@ -32,7 +32,7 @@ claude plugin marketplace update project-archie
 claude plugin update rotary-archie@project-archie
 ```
 
-There is a second plugin in the same marketplace, `rotary-brand-voice`, which helps with Rotary writing and design rather than policy. Install it the same way if you want it: `/plugin install rotary-brand-voice@project-archie`. A third, `archie-companion-builder`, is a beta that helps a district leader build a private companion skill from the district's own documents: `/plugin install archie-companion-builder@project-archie`. It is optional. Archie works on its own.
+There is a second plugin in the same marketplace, `rotary-brand-voice`, which helps with Rotary writing rather than policy. Install it the same way if you want it: `/plugin install rotary-brand-voice@project-archie`. A third, `archie-companion-builder`, is a beta that helps a district leader build a private companion skill from the district's own documents: `/plugin install archie-companion-builder@project-archie`. A fourth, `rotary-design-system`, helps build web pages, slides and documents in Rotary's colors and fonts: `/plugin install rotary-design-system@project-archie`. Each is optional. Archie works on its own.
 
 The version check further down this page still applies. Ask "What version of Archie are you?" after you restart.
 

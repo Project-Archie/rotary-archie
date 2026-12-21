@@ -53,6 +53,26 @@
       "skills": [
         "./skills/archie-companion-builder"
       ]
+    },
+    {
+      "name": "rotary-design-system",
+      "displayName": "Rotary Design System",
+      "source": "./plugins/rotary-design-system",
+      "description": "Builds web pages, slides and documents in Rotary's colors, fonts and layouts, with reserved space for your official logo.",
+      "author": {
+        "name": "Project Archie",
+        "email": "archie4rotary@gmail.com"
+      },
+      "homepage": "https://github.com/Project-Archie/rotary-archie",
+      "repository": "https://github.com/Project-Archie/rotary-archie",
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "rotary"
+      ],
+      "category": "rotary",
+      "skills": [
+        "./skills/rotary-design-system"
+      ]
     }
   ]
 }

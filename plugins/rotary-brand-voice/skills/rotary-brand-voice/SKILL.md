@@ -18,8 +18,8 @@ description: >
   rotary-archie. Do NOT use for non-Rotary content.
 metadata:
   status: draft
-  version: 0.2.5
-  last-updated: 2026-12-16
+  version: 0.2.6
+  last-updated: 2026-12-21
 ---
 # Rotary Brand Voice and Visual Identity
 
@@ -30,6 +30,15 @@ How Rotary content sounds and looks: voice, naming, color, typography, logos and
 ## Handoff contract with rotary-archie
 
 **rotary-archie decides what is policy correct. This skill decides how it sounds and looks.** Hand any policy question ("can our club do this," "what does RI require," "is this grant eligible") to rotary-archie if installed, or to the Rotary Support Center. Never answer policy here. When a piece needs both, settle policy first, then shape the copy.
+
+## Handoff with rotary-design-system
+
+**This skill keeps the words. rotary-design-system builds the visuals.** When the task is to build, lay out, or style a web page, slide deck, flyer, or document, or to give Rotary colors as code or components, hand the layout to rotary-design-system if it is installed, and supply the copy from here. The color, type, and logo sections below stay as the quick reference for checking copy and specs; where the two disagree, the Rotary Brand Center governs.
+
+## Coordinates with
+
+- rotary-design-system: hands off layout, tokens, and components / receives the words for a design.
+- rotary-archie: hands off policy questions / receives nothing.
 
 ## Two standards: marketing material and documents
 

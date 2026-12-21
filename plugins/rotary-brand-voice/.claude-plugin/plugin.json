@@ -1,6 +1,6 @@
 {
   "name": "rotary-brand-voice",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "description": "Voice, tone, naming, and visual identity for Rotary content from clubs, districts, and zones. Use for any request to write, draft, edit, rewrite, review, translate, or design Rotary material: newsletters, governor letters, social posts, flyers, posters, slide decks, event collateral, invitations, websites, email, speeches, press releases, recruitment and retention copy, award text, and design specs (colors and hex values, fonts, logo and lockup choices, imagery, type sizes, areas of focus). Trigger even when branding or design goes unmentioned, and on casual asks like \"make it sound like Rotary,\" \"clean this up,\" or \"what colors should we use.\" Worksheets, handouts, feedback forms, reports, memos, meeting notes, session specs, and trackers get the document standard, not the marketing standard. Do NOT use for Rotary policy or governance (RI Bylaws, Code of Policies, club constitution, grant rules, youth protection, district procedure); that is rotary-archie. Do NOT use for non-Rotary content.",
   "author": {
     "name": "Project Archie",

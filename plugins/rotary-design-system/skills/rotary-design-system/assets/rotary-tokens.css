@@ -1,0 +1,99 @@
+/* Rotary design tokens for club, district, and zone material.
+   Colors: the 26 published on the Rotary Brand Center (captured 2026-09-05),
+   used in their pure forms, never altered nor screened. No tints, no opacity,
+   no gradients on these colors.
+   Fonts: free options only (Open Sans, Arial, Georgia). Frutiger and Sentinel
+   are licensed and are not loaded here. Regular width only: no condensed or
+   narrow face.
+   No Rotary mark, logo, or icon is included. Reserve a logo zone instead.
+   Load Open Sans from Google Fonts in the page head:
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap"> */
+
+:root {
+  /* The 26 Brand Center colors */
+  --rotary-royal-blue: #17458f;  /* PMS 286C */
+  --rotary-gold: #f7a81b;        /* PMS 130C */
+  --rotary-azure: #0067c8;       /* PMS 2175C */
+  --rotary-sky-blue: #00a2e0;    /* PMS 2202C */
+  --rotary-cranberry: #d41367;   /* PMS 214C */
+  --rotary-cardinal: #e02927;    /* PMS 485C */
+  --rotary-turquoise: #00adbb;   /* PMS 7466C */
+  --rotary-orange: #ff7600;      /* PMS 2018C */
+  --rotary-violet: #901f93;      /* PMS 2070C */
+  --rotary-grass: #009739;       /* PMS 355C */
+  --rotary-powder-blue: #b9d9eb; /* PMS 290C */
+  --rotary-moss: #a7aca2;        /* PMS 7537C */
+  --rotary-lavender: #c6bcd0;    /* PMS 665C */
+  --rotary-taupe: #d9c89e;       /* PMS 7501C */
+  --rotary-stone: #9ba4b4;       /* PMS 2162C */
+  --rotary-slate: #657f99;       /* PMS 2165C */
+  --rotary-charcoal: #54565a;    /* Cool Gray 11C */
+  --rotary-pewter: #898a8d;      /* Cool Gray 8C */
+  --rotary-smoke: #b1b1b1;       /* Cool Gray 5C */
+  --rotary-silver: #d0cfcd;      /* Cool Gray 2C */
+  --white: #ffffff;
+  --black: #000000;
+  --rotary-storm: #7a6e66;       /* Warm Gray 10C */
+  --rotary-ash: #968b83;         /* Warm Gray 7C */
+  --rotary-platinum: #bfb7b0;    /* Warm Gray 3C */
+  --rotary-cloud: #d6d1ca;       /* Warm Gray 1C */
+
+  /* Areas of focus, in the fixed published order */
+  --aof-1: var(--rotary-azure);      /* Peacebuilding and conflict prevention */
+  --aof-2: var(--rotary-cardinal);   /* Disease prevention and treatment */
+  --aof-3: var(--rotary-sky-blue);   /* Water, sanitation, and hygiene */
+  --aof-4: var(--rotary-violet);     /* Maternal and child health */
+  --aof-5: var(--rotary-orange);     /* Basic education and literacy */
+  --aof-6: var(--rotary-turquoise);  /* Community economic development */
+  --aof-7: var(--rotary-grass);      /* Environment */
+
+  /* Roles (this skill's house mapping onto the palette, not a Rotary rule) */
+  --fg-1: var(--rotary-charcoal);        /* body text, 7.35:1 on white */
+  --fg-2: var(--rotary-pewter);          /* large or secondary text only, 3.45:1 */
+  --fg-headline: var(--rotary-royal-blue);
+  --fg-inverse: var(--white);
+  --link: var(--rotary-azure);
+  --link-hover: var(--rotary-royal-blue);
+  --bg-1: var(--white);
+  --bg-2: var(--rotary-cloud);
+  --bg-3: var(--rotary-silver);
+  --bg-brand: var(--rotary-royal-blue);
+  --bg-accent: var(--rotary-gold);       /* text on gold: royal blue or black, never white */
+  --border: var(--rotary-silver);
+  --border-strong: var(--rotary-smoke);
+  --success: var(--rotary-grass);
+  --warning: var(--rotary-gold);
+  --error: var(--rotary-cranberry);
+  --info: var(--rotary-azure);
+
+  /* Type */
+  --font-headline: 'Open Sans', Arial, 'Helvetica Neue', sans-serif;
+  --font-sans: 'Open Sans', Arial, 'Helvetica Neue', sans-serif;
+  --font-serif: Georgia, 'Times New Roman', serif;
+  --fs-12: 0.75rem; --fs-14: 0.875rem; --fs-16: 1rem; --fs-18: 1.125rem;
+  --fs-20: 1.25rem; --fs-24: 1.5rem; --fs-32: 2rem; --fs-40: 2.5rem;
+  --fs-56: 3.5rem; --fs-72: 4.5rem;
+
+  /* Space, radii, shadow */
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px;
+  --sp-6: 32px; --sp-7: 48px; --sp-8: 64px; --sp-9: 96px;
+  --r-0: 0px; --r-2: 2px; --r-4: 4px; --r-8: 8px; --r-circle: 50%;
+  --shadow-1: 0 1px 2px rgba(0,0,0,.06), 0 1px 3px rgba(0,0,0,.08);
+  --shadow-2: 0 4px 8px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.08);
+}
+
+body { font-family: var(--font-sans); color: var(--fg-1); background: var(--bg-1); line-height: 1.6; }
+.h1 { font-family: var(--font-headline); font-size: var(--fs-40); font-weight: 800; line-height: 1.08; color: var(--fg-headline); }
+.h2 { font-family: var(--font-headline); font-size: var(--fs-32); font-weight: 800; line-height: 1.15; color: var(--fg-headline); }
+.h3 { font-family: var(--font-sans); font-size: var(--fs-24); font-weight: 700; line-height: 1.25; color: var(--fg-headline); }
+.h4 { font-family: var(--font-sans); font-size: var(--fs-20); font-weight: 600; line-height: 1.3; }
+.eyebrow { font-family: var(--font-headline); font-size: var(--fs-12); font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: var(--rotary-azure); }
+.body-lg { font-size: var(--fs-18); line-height: 1.55; }
+.body-sm { font-size: var(--fs-14); line-height: 1.5; }
+.pullquote { font-family: var(--font-serif); font-size: var(--fs-24); font-style: italic; line-height: 1.4; }
+.caption { font-family: var(--font-serif); font-size: var(--fs-14); font-style: italic; color: var(--fg-1); }
+.gold-rule { border: 0; border-top: 4px solid var(--rotary-gold); width: 64px; margin: var(--sp-4) 0; }
+
+/* Reserved logo zone: never fill it with a drawn, typed, or generated mark. */
+.logo-zone { display: flex; align-items: center; justify-content: center; border: 1px dashed var(--rotary-smoke); border-radius: var(--r-2); padding: 0 var(--sp-2); text-align: center; font: 600 10px/1.2 var(--font-sans); color: var(--rotary-charcoal); }
+.photo-zone { display: flex; align-items: center; justify-content: center; background: var(--rotary-cloud); color: var(--rotary-charcoal); font: italic 14px/1.4 var(--font-serif); text-align: center; padding: var(--sp-4); }
