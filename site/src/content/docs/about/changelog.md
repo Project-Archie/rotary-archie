@@ -6,6 +6,25 @@ All notable changes to Project Archie. Rotary years run 1 July to 30 June.
 
 Version format: `ROTARY-YEAR.MAJOR.MINOR`. The first number is the Rotary year of the bundled governing documents. MAJOR increases when one of the seven critical governance rules changes; MINOR covers everything else.
 
+## [Website and install guides] - 2026-12-21
+
+Archie itself is unchanged at 2026.1.4.
+
+### Changed
+- Claude: adding Archie straight from GitHub is now the first install route in the README and the install guides, with steps for the web and desktop app. The guides no longer say it needs a paid plan. The zip upload still works on every plan.
+- The README says which assistants can add Archie from GitHub and which still need the zip, and how new versions arrive on each.
+
+### Fixed
+- Claude Code: updating by hand takes two commands. The guides gave one, which refreshed the list but could leave the older Archie in place.
+
+## [Rotary Brand Voice 0.2.5] - 2026-12-16
+
+Archie itself is unchanged at 2026.1.4.
+
+### Fixed
+- Rotary Brand Voice's description is now under the 1,024-character limit, so Claude shows it in full instead of cutting it off. What the skill does is unchanged.
+- The Claude Code plugin files no longer carry a `$schema` field, which Claude Code flagged with a warning on sync.
+
 ## [2026.1.4] - 2026-11-22
 
 ### Changed

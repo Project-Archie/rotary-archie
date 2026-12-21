@@ -25,7 +25,7 @@ Every assistant installs Archie the same way: download the zip, upload it as a s
 | Grok | SuperGrok and SuperGrok Heavy |
 | A command-line agent | Claude Code, Codex, Gemini CLI, Grok Build; see cli.md |
 
-Claude Code users have a shorter path: Archie installs as a plugin with two commands and updates with one. See the plugin section at the top of cli.md.
+Claude can also add Archie straight from GitHub, with no file to download. The steps are under Claude in assistants.md. Claude Code users install it with two commands; see the plugin section at the top of cli.md.
 
 Companion skills ship beside Archie. The first is `rotary-brand-voice`, which covers how Rotary content sounds and looks (voice, names, fonts, colors, logos, lockups) and never answers policy. Its packages sit on the same release page as Archie's: `rotary-brand-voice.zip` for the Claude, ChatGPT, and Grok upload dialogs and `rotary-brand-voice-v0.2.5.skill` for Claude Desktop. Install it the same way you installed Archie. Claude Code users run `/plugin install rotary-brand-voice@project-archie` instead.
 
@@ -55,7 +55,7 @@ Archie gets a new version whenever Rotary International revises a governing docu
 
 1. Start a conversation and type "What version of Archie are you?" Archie answers with a version number and a date.
 2. Compare that number against the one at https://github.com/Project-Archie/rotary-archie/releases/latest.
-3. If the release is newer, download the new file and install it the same way you installed the first one.
+3. If the release is newer, update the way you installed. If you added Archie to Claude from GitHub, use **Check for updates**. If you uploaded a file, download the new one and install it the same way as the first.
 
 You can also just wait to be told. Your Zone coordinator sends a note whenever a new version is posted.
 

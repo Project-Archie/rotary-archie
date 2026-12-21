@@ -25,7 +25,12 @@ If you use Claude Code, this is the easiest way in. Archie is published as a plu
 
 4. Restart Claude Code so it picks up the new plugin.
 
-To get a newer version later, run `/plugin marketplace update project-archie` and then restart. Claude Code does not update outside marketplaces on its own, so nothing changes underneath you unless you ask. If you would rather it kept itself current, open `/plugin`, find the project-archie marketplace in the list, and switch auto-update on for it.
+Claude Code does not update outside marketplaces on its own. To have new versions arrive by themselves, type `/plugin`, open the **Marketplaces** tab, select project-archie, and turn on auto-update. To update by hand instead, run both of these in your terminal, in this order, then restart Claude Code:
+
+```
+claude plugin marketplace update project-archie
+claude plugin update rotary-archie@project-archie
+```
 
 There is a second plugin in the same marketplace, `rotary-brand-voice`, which helps with Rotary writing and design rather than policy. Install it the same way if you want it: `/plugin install rotary-brand-voice@project-archie`. It is optional. Archie works on its own.
 
@@ -72,6 +77,6 @@ Archie should answer with a version number and a date. Compare it with the versi
 
 ## How updates arrive
 
-If you installed the plugin in Claude Code, run `/plugin marketplace update project-archie`, then restart Claude Code. That is the whole update.
+If you installed the plugin in Claude Code, turn on auto-update or run the two update commands in the plugin section at the top of this page, then restart Claude Code.
 
 Everyone else: run `npx skills add Project-Archie/rotary-archie` again and let it overwrite the old copy. If you cloned the repository instead, run `git pull` in it. Either way, restart your agent afterwards. Every release is listed at https://github.com/Project-Archie/rotary-archie/releases, and your Zone coordinator announces each new version.

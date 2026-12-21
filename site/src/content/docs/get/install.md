@@ -20,7 +20,27 @@ If the download link does not work for you, open https://github.com/Project-Arch
 
 ## Claude
 
-Works on every Claude plan: Free, Pro, Max, Ultra, Team, and Enterprise.
+Works on every Claude plan: Free, Pro, Max, Ultra, Team, and Enterprise. You can add Archie from GitHub, with no file to download, or upload the zip.
+
+### Add Archie from GitHub
+
+Archie's GitHub page doubles as a plugin marketplace: a list of add-ons that Claude can read directly. You do not need a GitHub account.
+
+1. Open https://claude.ai/customize/plugins and sign in, or open the Claude desktop app and click **Customize**, then **Plugins**.
+2. Click **Add**, then **Add marketplace**, then **Add from a repository**.
+3. Type `Project-Archie/rotary-archie`, pick the result named rotary-archie if a list appears, and click **Sync**. Two add-ons appear: Archie and Rotary Brand Voice.
+4. On the **Archie** row, click **Add**. Rotary Brand Voice is optional. It helps with Rotary writing and design.
+5. Start a new conversation and ask "What version of Archie are you?" Archie answers with a version number and a date.
+
+Archie is now on your Claude account, so it also works in the Claude app on your phone.
+
+If you uploaded the Archie zip to Claude before, remove that copy under **Customize**, then **Skills**, so that you do not have an old Archie beside the new one.
+
+To get a new version, go back to **Plugins**, click **Add**, then **Manage marketplaces**. Open the menu beside rotary-archie and choose **Check for updates**. The menu also has a **Sync automatically** setting. Turn it on if you want new versions to arrive by themselves; Claude may ask you to give it access to GitHub first. You can still choose **Check for updates** at any time.
+
+Plugins are available on every Claude plan, including Free. On a Team or Enterprise plan, your organization may limit which marketplaces you can add. If Claude refuses, ask your administrator or use the zip file.
+
+### Or upload the zip
 
 1. Open https://claude.ai in your web browser and sign in.
 2. Click your name at the bottom left, then **Settings**. In the settings list, click **Capabilities**, and make sure **Create and edit files** is switched on. Skills need it.
@@ -84,10 +104,8 @@ These are optional. The zip upload above works for everyone.
 
 **Claude desktop app.** Download `rotary-archie-v2026.1.4.skill` from the **Assets** list on the release page (https://github.com/Project-Archie/rotary-archie/releases/latest) and double-click it. Claude Desktop installs it directly.
 
-**Claude paid plans: add Archie from GitHub.** On Pro, Max, Ultra, Team, or Enterprise, Claude can add Archie straight from its GitHub page. Click **Customize**, then the **Plugins** tab, then **Add**, then **Add marketplace**. Choose **Add from a repository**, type `Project-Archie/rotary-archie`, pick the result named rotary-archie, and click **Sync**. On the **Archie** row, click **Add**. Updates do not arrive by themselves on this route (pending test)<!-- PT-2 -->: to look for a new version, click **Add**, then **Manage marketplaces**, open the menu beside rotary-archie, and choose **Check for updates**. The option may be missing in the Windows desktop app (pending test)<!-- PT-7 -->; if you do not see it, use the zip upload.
-
 **Command-line agents.** Claude Code, Codex, Gemini CLI, and Grok Build install Archie with one command. See [Install in a command-line agent](/rotary-archie/get/cli/).
 
 ## How updates arrive
 
-New versions are posted at https://github.com/Project-Archie/rotary-archie/releases/latest. To update, download the new `rotary-archie.zip` and upload it the same way you did here, replacing the old one. Your Zone coordinator also announces each new version. To be notified by GitHub, open that page, click **Watch**, choose **Custom**, and tick **Releases**.
+New versions are posted at https://github.com/Project-Archie/rotary-archie/releases/latest. If you added Archie to Claude from GitHub, use **Check for updates**. Otherwise, download the new `rotary-archie.zip` and upload it the same way you did here, replacing the old one. Your Zone coordinator also announces each new version. To be notified by GitHub, open that page, click **Watch**, choose **Custom**, and tick **Releases**.

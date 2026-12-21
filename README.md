@@ -13,33 +13,68 @@ Archie is a community project, not an official Rotary International product, and
 ## What is in this repository
 
 - `plugins/rotary-archie/skills/rotary-archie/` is the Archie skill: a folder of instructions plus its own copy of the eight RI governing documents for the 2026 Rotary year. Install it once on any assistant that supports skills and you have Archie.
-- `.claude-plugin/marketplace.json` makes this repository a Claude Code plugin marketplace. Each folder under `plugins/` holds one skill.
+- `.claude-plugin/marketplace.json` makes this repository a plugin marketplace that Claude can add straight from GitHub. Each folder under `plugins/` holds one skill.
 - `docs/install/` has step-by-step install guides per platform.
 - `docs/add-memory-projects.md` explains the optional Projects layer (conversation memory, your own district files).
 - `docs/instructions/` holds the paste-in instruction texts for Projects, plus the older Custom GPT text. The public Archie GPT stops working on December 11, 2026.
 - `CHANGELOG.md` lists what changed in each version.
 
-## Install as a Claude Code plugin
+## Install Archie
 
-This repository is also a Claude Code plugin marketplace. In Claude Code:
+There are two ways to install Archie. Pick the one that matches your assistant.
+
+| You use | Install this way | How you get new versions |
+|---|---|---|
+| Claude, in a web browser or the desktop app | Add Archie from GitHub | Click **Check for updates**. No download |
+| Claude Code | Add Archie from GitHub, with two commands | Turn on auto-update once, or run two commands |
+| ChatGPT at work or school, where an administrator manages the workspace | Upload the zip file | Download and upload the new zip |
+| ChatGPT on your own account (Plus) | Upload the zip file | Download and upload the new zip |
+| Grok (SuperGrok, SuperGrok Heavy) | Upload the zip file | Download and upload the new zip |
+| Codex, Gemini CLI, Grok Build | `npx skills add Project-Archie/rotary-archie` | Run the same command again |
+
+### Add Archie from GitHub (Claude)
+
+This page doubles as a plugin marketplace. A marketplace is a list of add-ons that Claude can read straight from GitHub. You give Claude the address once, and after that there is no file to download. You do not need a GitHub account.
+
+1. Open https://claude.ai/customize/plugins and sign in, or open the Claude desktop app and click **Customize**, then **Plugins**.
+2. Click **Add**, then **Add marketplace**, then **Add from a repository**.
+3. Type `Project-Archie/rotary-archie`, pick the result named rotary-archie if a list appears, and click **Sync**. Two add-ons appear: Archie and Rotary Brand Voice.
+4. On the **Archie** row, click **Add**. Rotary Brand Voice is optional. It helps with Rotary writing and design.
+5. Start a new conversation and ask "What version of Archie are you?" Archie answers with a version number and a date.
+
+Archie is now on your Claude account, so it also works in the Claude app on your phone.
+
+If you uploaded the Archie zip to Claude before, remove that copy under **Customize**, then **Skills**, so that you do not have an old Archie beside the new one.
+
+To get a new version, go back to **Plugins**, click **Add**, then **Manage marketplaces**. Open the menu beside rotary-archie and choose **Check for updates**. The menu also has a **Sync automatically** setting. Turn it on if you want new versions to arrive by themselves; Claude may ask you to give it access to GitHub first. You can still choose **Check for updates** at any time.
+
+Plugins are available on every Claude plan, including Free. On a Team or Enterprise plan, your organization may limit which marketplaces you can add. If Claude refuses, ask your administrator or use the zip file.
+
+### Add Archie from GitHub (Claude Code)
+
+Type these two commands in Claude Code, one at a time:
 
 ```
 /plugin marketplace add Project-Archie/rotary-archie
 /plugin install rotary-archie@project-archie
 ```
 
-Restart Claude Code afterwards. Update later with `/plugin marketplace update project-archie`. The marketplace also carries `rotary-brand-voice`, an optional companion for Rotary writing and design; install it the same way if you want it. Outside Claude Code, the companion's packages sit on the same release page as Archie's: `rotary-brand-voice.zip` (Claude, ChatGPT, Grok upload) and `rotary-brand-voice-v0.2.5.skill` (Claude Desktop). Companion versions move independently of Archie's.
+Then restart Claude Code. For the optional companion, run `/plugin install rotary-brand-voice@project-archie`.
 
-## Install Archie
+To have new versions arrive by themselves, type `/plugin`, open the **Marketplaces** tab, select project-archie, and turn on auto-update. It is off until you do. To update by hand instead, run both of these in your terminal, in this order, then restart Claude Code:
 
-Download the newest zip by clicking [this link](https://github.com/Project-Archie/rotary-archie/releases/latest/download/rotary-archie.zip). Your browser saves `rotary-archie.zip`. If the link does not work, open the [latest release](https://github.com/Project-Archie/rotary-archie/releases/latest) and click `rotary-archie.zip` under **Assets**. Every assistant installs it the same way: upload the zip as a skill, then ask "What version of Archie are you?" in a new conversation. [docs/install/assistants.md](docs/install/assistants.md) has the steps for each one. Claude desktop app users can double-click `rotary-archie-v2026.1.4.skill` from the same **Assets** list.
+```
+claude plugin marketplace update project-archie
+claude plugin update rotary-archie@project-archie
+```
 
-| Assistant | Plans that support skills | Guide |
-|---|---|---|
-| Claude | Every plan, including Free. Paid plans can also add Archie from GitHub | [docs/install/assistants.md](docs/install/assistants.md) |
-| ChatGPT | Plus, Business, Enterprise, Edu, Healthcare. Archie answers in Work mode only. Not available on Free | [docs/install/assistants.md](docs/install/assistants.md) |
-| Grok | SuperGrok, SuperGrok Heavy | [docs/install/assistants.md](docs/install/assistants.md) |
-| Command-line agents (Claude Code, Codex, Gemini CLI, Grok Build) | `npx skills add Project-Archie/rotary-archie` | [docs/install/cli.md](docs/install/cli.md) |
+### Upload the zip file (ChatGPT, Grok, or any Claude plan)
+
+Download the newest zip by clicking [this link](https://github.com/Project-Archie/rotary-archie/releases/latest/download/rotary-archie.zip). Your browser saves `rotary-archie.zip`. Leave it zipped. If the link does not work, open the [latest release](https://github.com/Project-Archie/rotary-archie/releases/latest) and click `rotary-archie.zip` under **Assets**. Upload the zip as a skill, then ask "What version of Archie are you?" in a new conversation. Claude desktop app users can double-click `rotary-archie-v2026.1.4.skill` from the same **Assets** list instead.
+
+[docs/install/assistants.md](docs/install/assistants.md) has the upload steps for each assistant, and [docs/install/cli.md](docs/install/cli.md) covers command-line agents. ChatGPT Free cannot add skills.
+
+The companion's packages sit on the same release page: `rotary-brand-voice.zip` (Claude, ChatGPT, Grok upload) and `rotary-brand-voice-v0.2.5.skill` (Claude Desktop). Companion versions move independently of Archie's.
 
 The public Archie GPT stops working on December 11, 2026, when OpenAI ends Custom GPTs. If the skill will not load for you, for example on ChatGPT Free, use Claude's free plan with the same file. On ChatGPT Go, Plus or higher you can also set up a ChatGPT Project with pasted instructions and the eight Rotary documents uploaded by hand (a Free project holds only five files). See [docs/add-memory-projects.md](docs/add-memory-projects.md).
 
@@ -47,7 +82,7 @@ The Gemini app is not supported yet. Google's skills feature is in beta and, in 
 
 ## Check your version
 
-Ask Archie: **"What version of Archie are you?"** It answers with its version and date. Compare with the latest release above. When a new version is out, download the new zip and upload it the same way you installed the first time.
+Ask Archie: **"What version of Archie are you?"** It answers with its version and date. Compare that with the latest release above. If yours is older, update it the way you installed it: in Claude, use **Check for updates**; if you uploaded the zip, download the new one and upload it again.
 
 Get notified: on this page click **Watch**, then **Custom**, then tick **Releases**.
 

@@ -4,10 +4,11 @@ title: "Check your version and update"
 
 Ask Archie: **"What version of Archie are you?"** It answers with its version number and the date it was last updated. Compare that with the version shown on the [home page](/rotary-archie/).
 
-If yours is older, download the newest file and upload it the same way you did the first time. Your assistant replaces the old version.
+If yours is older, update it the way you installed it.
 
-- [Download rotary-archie.zip](https://github.com/Project-Archie/rotary-archie/releases/latest/download/rotary-archie.zip) for Claude, ChatGPT, and Grok.
-- Claude Code users run `/plugin marketplace update project-archie`.
+- **Added to Claude from GitHub:** click **Customize**, then **Plugins**, then **Add**, then **Manage marketplaces**. Open the menu beside rotary-archie and choose **Check for updates**.
+- **Uploaded the zip to Claude, ChatGPT, or Grok:** [download the newest rotary-archie.zip](https://github.com/Project-Archie/rotary-archie/releases/latest/download/rotary-archie.zip) and upload it the same way you did the first time, replacing the old version.
+- **Claude Code:** turn on auto-update, or run the two commands in [Install in a command-line agent](/rotary-archie/get/cli/).
 
 To hear about new versions, open the [GitHub page](https://github.com/Project-Archie/rotary-archie), click **Watch**, then **Custom**, then tick **Releases**. A GitHub account is needed for this step only.
 
