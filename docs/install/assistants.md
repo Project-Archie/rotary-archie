@@ -1,8 +1,14 @@
 # Install Archie
 
-Archie is a skill: one file, `rotary-archie.zip`, that you add to the AI assistant you already use. It installs the same way on Claude, ChatGPT, and Grok, and setup takes about five minutes. If you run an AI agent in a terminal window instead, see cli.md.
+Archie is a skill that you add to the AI assistant you already use. Setup takes about five minutes, and there are two ways to do it:
 
-## Every assistant, three steps
+- **Claude:** add Archie from GitHub, with no file to download. Go to [Claude](#claude) below.
+- **ChatGPT desktop app:** add Archie from GitHub the same way. Go to [ChatGPT](#chatgpt) below.
+- **ChatGPT on the web, and Grok:** upload one file, `rotary-archie.zip`, using the three steps below. This works on Claude too.
+
+If you run an AI agent in a terminal window instead, see cli.md.
+
+## Upload the zip file, three steps
 
 1. **Download the file.** Click https://github.com/Project-Archie/rotary-archie/releases/latest/download/rotary-archie.zip. Your browser saves `rotary-archie.zip` to your Downloads folder, and the link always gives you the newest version. Leave the file zipped: do not open it or unzip it.
 2. **Upload it as a skill.** Open your assistant's skills settings and upload the zip. Your assistant's section below shows exactly where to click.
@@ -52,7 +58,19 @@ If Claude answers a Rotary question without Archie, type `/` in the message box 
 
 ## ChatGPT
 
-Works on ChatGPT Plus and on work and school workspaces (Business, Enterprise, Edu, and Healthcare). ChatGPT Free cannot add skills; use Claude's free plan with the same file instead. Go and Pro have not been tested.
+Works on ChatGPT Plus and on work and school workspaces (Business, Enterprise, Edu, and Healthcare). ChatGPT Free cannot upload skills, but it can add Archie from GitHub in the desktop app. Uploading on Go and Pro has not been tested.
+
+### Add Archie from GitHub in the desktop app
+
+1. Open the ChatGPT desktop app on a Mac or a Windows PC and click **Plugins**.
+2. Click **Add**, then **Add marketplace**. The wording varies a little by app version.
+3. Enter `Project-Archie/rotary-archie` as the source. If you see **Git ref** and **Sparse paths**, leave them empty.
+4. Choose the new marketplace in the plugin list, select **Archie**, and install it. If the marketplace does not appear, quit the app and open it again.
+5. Start a new conversation in **Codex**, inside the same app, and ask "What version of Archie are you?"
+
+Added this way, Archie works in Codex inside the desktop app. To use Archie in ordinary ChatGPT conversations, on the web or on your phone, upload the zip instead. If the app says it needs Git, install it from https://git-scm.com/downloads or use the zip.
+
+### Or upload the zip in ChatGPT
 
 1. Sign in at https://chatgpt.com. If you have both a personal and a work login, check that the account you want shows at the bottom left.
 2. In the left sidebar, click **Plugins**, then the **Skills** tab at the top.

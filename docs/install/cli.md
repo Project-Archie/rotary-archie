@@ -34,6 +34,28 @@ There is a second plugin in the same marketplace, `rotary-brand-voice`, which he
 
 The version check further down this page still applies. Ask "What version of Archie are you?" after you restart.
 
+## Codex: install as a plugin
+
+Run these two commands in your terminal, then start a new session:
+
+```
+codex plugin marketplace add Project-Archie/rotary-archie
+codex plugin add rotary-archie@project-archie
+```
+
+To get a newer version later, run `codex plugin marketplace upgrade project-archie`.
+
+## Grok Build: install as a plugin
+
+Grok Build is xAI's terminal app. Run these two commands, then start a new session:
+
+```
+grok plugin marketplace add Project-Archie/rotary-archie
+grok plugin install rotary-archie --trust
+```
+
+The `--trust` flag tells Grok Build to go ahead with the install. To get a newer version later, run `grok plugin marketplace update`, then `grok plugin update rotary-archie`.
+
 ## The one command
 
 This works everywhere, including Claude Code if you would rather not use the plugin route above.
@@ -76,5 +98,7 @@ Archie should answer with a version number and a date. Compare it with the versi
 ## How updates arrive
 
 If you installed the plugin in Claude Code, turn on auto-update or run the two update commands in the plugin section at the top of this page, then restart Claude Code.
+
+If you installed the plugin in Codex or Grok Build, use the update command in that section.
 
 Everyone else: run `npx skills add Project-Archie/rotary-archie` again and let it overwrite the old copy. If you cloned the repository instead, run `git pull` in it. Either way, restart your agent afterwards. Every release is listed at https://github.com/Project-Archie/rotary-archie/releases, and your Zone coordinator announces each new version.

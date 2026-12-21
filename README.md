@@ -27,10 +27,11 @@ There are two ways to install Archie. Pick the one that matches your assistant.
 |---|---|---|
 | Claude, in a web browser or the desktop app | Add Archie from GitHub | Click **Check for updates**. No download |
 | Claude Code | Add Archie from GitHub, with two commands | Turn on auto-update once, or run two commands |
-| ChatGPT at work or school, where an administrator manages the workspace | Upload the zip file | Download and upload the new zip |
-| ChatGPT on your own account (Plus) | Upload the zip file | Download and upload the new zip |
+| ChatGPT desktop app | Add Archie from GitHub. Works in Codex inside the app | Run `codex plugin marketplace upgrade project-archie`, or remove Archie and add it again |
+| ChatGPT on the web (Plus, or a work or school account) | Upload the zip file | Download and upload the new zip |
 | Grok (SuperGrok, SuperGrok Heavy) | Upload the zip file | Download and upload the new zip |
-| Codex, Gemini CLI, Grok Build | `npx skills add Project-Archie/rotary-archie` | Run the same command again |
+| Codex or Grok Build in a terminal | Add Archie from GitHub, with two commands | Run the update command in [docs/install/cli.md](docs/install/cli.md) |
+| Gemini CLI and other command-line agents | `npx skills add Project-Archie/rotary-archie` | Run the same command again |
 
 ### Add Archie from GitHub (Claude)
 
@@ -68,11 +69,37 @@ claude plugin marketplace update project-archie
 claude plugin update rotary-archie@project-archie
 ```
 
-### Upload the zip file (ChatGPT, Grok, or any Claude plan)
+### Add Archie from GitHub (ChatGPT desktop app)
+
+1. Open the ChatGPT desktop app on a Mac or a Windows PC and click **Plugins**.
+2. Click **Add**, then **Add marketplace**. The wording varies a little by app version.
+3. Enter `Project-Archie/rotary-archie` as the source. If you see **Git ref** and **Sparse paths**, leave them empty.
+4. Choose the new marketplace in the plugin list, select **Archie**, and install it. If the marketplace does not appear, quit the app and open it again.
+5. Start a new conversation in **Codex**, inside the same app, and ask "What version of Archie are you?"
+
+Added this way, Archie works in Codex inside the desktop app. To use Archie in ordinary ChatGPT conversations, on the web or on your phone, upload the zip instead. If the app says it needs Git, install it from https://git-scm.com/downloads or use the zip.
+
+### Add Archie from GitHub (Codex or Grok Build in a terminal)
+
+For Codex:
+
+```
+codex plugin marketplace add Project-Archie/rotary-archie
+codex plugin add rotary-archie@project-archie
+```
+
+For Grok Build, xAI's terminal app:
+
+```
+grok plugin marketplace add Project-Archie/rotary-archie
+grok plugin install rotary-archie --trust
+```
+
+### Upload the zip file (ChatGPT on the web, Grok, or any Claude plan)
 
 Download the newest zip by clicking [this link](https://github.com/Project-Archie/rotary-archie/releases/latest/download/rotary-archie.zip). Your browser saves `rotary-archie.zip`. Leave it zipped. If the link does not work, open the [latest release](https://github.com/Project-Archie/rotary-archie/releases/latest) and click `rotary-archie.zip` under **Assets**. Upload the zip as a skill, then ask "What version of Archie are you?" in a new conversation. Claude desktop app users can double-click `rotary-archie-v2026.1.4.skill` from the same **Assets** list instead.
 
-[docs/install/assistants.md](docs/install/assistants.md) has the upload steps for each assistant, and [docs/install/cli.md](docs/install/cli.md) covers command-line agents. ChatGPT Free cannot add skills.
+[docs/install/assistants.md](docs/install/assistants.md) has the upload steps for each assistant, and [docs/install/cli.md](docs/install/cli.md) covers command-line agents. ChatGPT Free cannot upload skills.
 
 The companion's packages sit on the same release page: `rotary-brand-voice.zip` (Claude, ChatGPT, Grok upload) and `rotary-brand-voice-v0.2.5.skill` (Claude Desktop). Companion versions move independently of Archie's.
 

@@ -400,8 +400,13 @@ html.motion .hl.run::after { transform: scaleX(1); transition: transform var(--d
 .foot.slim nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
 .foot.slim .legal { grid-column: 1 / -1; }
 .vline { font-size: .9375rem; text-align: center; color: var(--on-note); }
+.routes { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; max-width: 1000px; margin-inline: auto; width: 100%; }
+.routes .install { max-width: none; grid-template-rows: auto 1fr auto; }
+.routes .install ol { align-content: start; }
+.routes h3 { font-size: 1.25rem; }
+.routes .file { overflow-wrap: anywhere; }
 @media (max-width: 960px) {
-  .where, .jobs { grid-template-columns: minmax(0,1fr); }
+  .routes, .where, .jobs { grid-template-columns: minmax(0,1fr); }
   .stage.one .wrap { padding-block: 56px 64px; }
   .foot.slim .wrap { grid-template-columns: minmax(0,1fr); }
 }

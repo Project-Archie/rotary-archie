@@ -10,6 +10,8 @@ Archie itself is unchanged at 2026.1.4.
 
 ### Changed
 - Claude: adding Archie straight from GitHub is now the first install route in the README and the install guides, with steps for the web and desktop app. The guides no longer say it needs a paid plan. The zip upload still works on every plan.
+- The website home page, Start here, and the opening of the install guide now show the GitHub route beside the zip upload.
+- ChatGPT desktop app, Codex and Grok Build: the guides now show how to add Archie from GitHub as a plugin marketplace. ChatGPT on the web and the Grok app still use the zip.
 - The README says which assistants can add Archie from GitHub and which still need the zip, and how new versions arrive on each.
 
 ### Fixed

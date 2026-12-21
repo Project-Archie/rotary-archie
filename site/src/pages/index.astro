@@ -113,26 +113,39 @@ const pt = (id: string) => `<!-- ${id} -->`;
       <div class="wrap get">
         <div class="head center">
           <h2 id="h-get">Add Archie to your assistant</h2>
-          <p>Archie is a skill: one file, <b class="file">rotary-archie.zip</b>, that you add to the assistant you already use. It installs the same way everywhere and takes about five minutes.</p>
+          <p>Claude and the ChatGPT desktop app can add Archie straight from GitHub. Everywhere else, upload one file. Either way it takes about five minutes.</p>
         </div>
-        <div class="install sq">
-          <ol>
-            <li><span>Download <b class="file">rotary-archie.zip</b>. Leave it zipped.</span></li>
-            <li><span>In your assistant, open <b>Skills</b> and upload the file. The cards below show where.</span></li>
-            <li><span>Start a new conversation and ask <q>What version of Archie are you?</q> It should answer <b>{release.version}</b>.</span></li>
-          </ol>
-          <div class="dl"><a class="btn fill sq" href={DOWNLOAD}><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg>Download rotary-archie.zip</a><small>Always the newest version.</small></div>
+        <!-- GitHub route first, zip second (Jason, 2026-12-21: "Draft that"; "ChatGPT takes marketplaces"). -->
+        <div class="routes">
+          <div class="install sq">
+            <h3>Claude or the ChatGPT desktop app: add it from GitHub</h3>
+            <ol>
+              <li><span>Open <b>Plugins</b> (in Claude it is under <b>Customize</b>). Click <b>Add</b>, then <b>Add marketplace</b>.</span></li>
+              <li><span>Enter <b class="file">Project-Archie/rotary-archie</b>, then add <b>Archie</b> from the list.</span></li>
+              <li><span>Start a new conversation and ask <q>What version of Archie are you?</q> It should answer <b>{release.version}</b>.</span></li>
+            </ol>
+            <div class="dl"><a class="btn fill sq" href="https://claude.ai/customize/plugins">Open Claude plugins</a><small>No file to download.</small></div>
+          </div>
+          <div class="install sq">
+            <h3>ChatGPT on the web, or Grok: upload the file</h3>
+            <ol>
+              <li><span>Download <b class="file">rotary-archie.zip</b>. Leave it zipped.</span></li>
+              <li><span>In your assistant, open <b>Plugins</b>, then <b>Skills</b>, and upload the file.</span></li>
+              <li><span>Start a new conversation (in ChatGPT, switch to <b>Work</b> first) and ask <q>What version of Archie are you?</q> It should answer <b>{release.version}</b>.</span></li>
+            </ol>
+            <div class="dl"><a class="btn fill sq" href={DOWNLOAD}><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg>Download rotary-archie.zip</a><small>Always the newest version. Works in Claude too.</small></div>
+          </div>
         </div>
         <ul class="where">
           <li class="sq"><h3>Claude</h3><dl>
             <div><dt>Plans</dt><dd>Every plan, including Free</dd></div>
-            <div><dt>Upload at</dt><dd>Customize, then Skills, then Add</dd></div>
-            <div><dt>Watch for</dt><dd>Turn on Create and edit files in Settings, Capabilities first.</dd></div>
+            <div><dt>Add at</dt><dd>Customize, then Plugins, then Add</dd></div>
+            <div><dt>Watch for</dt><dd>If you uploaded the zip before, remove that copy under Customize, then Skills.</dd></div>
           </dl><a href={u('get/install/#claude')}>Claude steps</a></li>
           <li class="sq"><h3>ChatGPT</h3><dl>
             <div><dt>Plans</dt><dd>Plus, Business, Enterprise, Edu and Healthcare. Not Free</dd></div>
             <div><dt>Upload at</dt><dd>Plugins, then Skills, then Add</dd></div>
-            <div><dt>Watch for</dt><dd>Switch the toggle at the top to Work. In Chat mode ChatGPT skips Archie.</dd></div>
+            <div><dt>Watch for</dt><dd>After an upload, switch the toggle at the top to Work. Added from GitHub, Archie works in Codex inside the desktop app.</dd></div>
           </dl><a href={u('get/install/#chatgpt')}>ChatGPT steps</a></li>
           <li class="sq"><h3>Grok</h3><dl>
             <div><dt>Plans</dt><dd>SuperGrok and SuperGrok Heavy</dd></div>
