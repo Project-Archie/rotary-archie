@@ -86,7 +86,7 @@ Added this way, Archie works in Codex inside the desktop app. To use Archie in o
 
 ### One plugin with all four
 
-`rotary-archie-suite.zip` holds Archie, Rotary Brand Voice, Rotary Design System and Archie Companion Builder (beta) as one ChatGPT plugin, so a single upload adds all four.
+`rotary-archie-suite.zip` holds Archie, Rotary Brand Voice, Rotary Design System and Archie Companion Builder (beta) as one ChatGPT plugin, so a single upload adds all four. Tested on ChatGPT Plus; other plans have not been tested.
 
 1. Download the file: https://project-archie.github.io/rotary-archie/downloads/rotary-archie-suite.zip. Leave it zipped.
 2. At https://chatgpt.com, click **Plugins** in the left sidebar, then **Add**, then **Upload plugin archive**.
