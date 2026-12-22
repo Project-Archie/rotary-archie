@@ -25,11 +25,25 @@ export default defineConfig({
       plugins: [starlightLinksValidator({ exclude: ['/rotary-archie/'] })],
       sidebar: [
         'start-here',
-        { label: 'Get Archie', items: ['get/install', 'get/cli', 'get/no-assistant', 'get/test', 'get/update'] },
-        { label: 'Use Archie', items: ['use/prompts', 'use/prompts/basic', 'use/prompts/intermediate', 'use/prompts/strategic', 'use/answers', 'use/memory'] },
+        // sidebar labels are short on purpose: Starlight's prev/next cards show the sidebar label (2026-12-21)
+        { label: 'Get Archie', items: [
+          'get/install',
+          { slug: 'get/cli', label: 'Command-line agents' },
+          'get/test',
+          'get/no-assistant',
+          { slug: 'get/update', label: 'Version and updates' },
+        ] },
+        { label: 'Use Archie', items: [
+          'use/prompts',
+          { slug: 'use/prompts/basic', label: 'Basic prompts' },
+          { slug: 'use/prompts/intermediate', label: 'Intermediate prompts' },
+          { slug: 'use/prompts/strategic', label: 'Strategic prompts' },
+          { slug: 'use/answers', label: 'Reading an answer' },
+          { slug: 'use/memory', label: 'Give Archie memory' },
+        ] },
         'customize',
         'companions',
-        { label: 'About', items: ['about', 'about/sources', 'about/changelog'] },
+        { label: 'About', items: [{ slug: 'about', label: 'About Archie' }, { slug: 'about/sources', label: 'Document sources' }, 'about/changelog'] },
       ],
     }),
   ],

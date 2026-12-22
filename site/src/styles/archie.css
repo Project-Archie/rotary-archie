@@ -15,3 +15,6 @@
   background: var(--sl-color-accent-low); color: var(--sl-color-accent-high); font-size: var(--sl-text-sm);
 }
 .archie-disclaimer { font-size: var(--sl-text-sm); color: var(--sl-color-gray-3); margin-top: 1.5rem; }
+/* Starlight sets prev/next titles at --sl-text-2xl; long page titles wrapped into tall cards (2026-12-21) */
+.pagination-links .link-title { font-size: var(--sl-text-lg); line-height: 1.35; font-weight: 600; }
+.pagination-links a { padding: 0.75rem 1rem; }

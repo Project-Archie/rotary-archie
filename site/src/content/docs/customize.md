@@ -6,7 +6,7 @@ Customizing Archie means adding your district's standing rules, operating polici
 
 ## Status
 
-This page describes a setup that is still in development. Ready-made code snippets, templates, and worked examples are not yet available.
+This page describes a setup that is still in development. Ready-made code snippets, templates, and worked examples are not yet available. Archie Companion Builder (beta) is in Archie's marketplace for testers: it helps you build a private companion skill from your district's own documents.
 
 ## Who this is for
 
