@@ -8,6 +8,7 @@ If yours is older, update it the way you installed it.
 
 - **Added to Claude from GitHub:** click **Customize**, then **Plugins**, then **Add**, then **Manage marketplaces**. Open the menu beside rotary-archie and choose **Check for updates**.
 - **Uploaded the zip to Claude, ChatGPT, or Grok:** [download the newest rotary-archie.zip](https://github.com/Project-Archie/rotary-archie/releases/latest/download/rotary-archie.zip) and upload it the same way you did the first time, replacing the old version.
+- **Added Rotary Archie Suite to ChatGPT as one plugin:** [download the newest rotary-archie-suite.zip](https://project-archie.github.io/rotary-archie/downloads/rotary-archie-suite.zip). In **Plugins**, open **Rotary Archie Suite**, click **...**, then **Edit**, then the **...** beside **Save and publish**, and choose **Upload new version**.
 - **ChatGPT desktop app, Codex or Grok Build, added from GitHub:** use the update commands in [Install in a command-line agent](/rotary-archie/get/cli/). In the desktop app you can also remove Archie from **Plugins** and add it again.
 - **Claude Code:** turn on auto-update, or run the two commands in [Install in a command-line agent](/rotary-archie/get/cli/).
 

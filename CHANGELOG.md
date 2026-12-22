@@ -4,6 +4,13 @@ All notable changes to Project Archie. Rotary years run 1 July to 30 June.
 
 Version format: `ROTARY-YEAR.MAJOR.MINOR`. The first number is the Rotary year of the bundled governing documents. MAJOR increases when one of the seven critical governance rules changes; MINOR covers everything else.
 
+## [Rotary Archie Suite for ChatGPT] - 2026-12-21
+
+Archie itself is unchanged at 2026.1.4.
+
+### Added
+- Rotary Archie Suite, one ChatGPT plugin file that adds Archie, Rotary Brand Voice, Rotary Design System and Archie Companion Builder (beta) together. Download [rotary-archie-suite.zip](https://project-archie.github.io/rotary-archie/downloads/rotary-archie-suite.zip). The install page has the steps, and the update page shows how to load a new version with **Upload new version**. The skills inside are the same as in the marketplace.
+
 ## [Rotary Design System 0.1.0 and Rotary Brand Voice 0.2.6] - 2026-12-21
 
 Archie itself is unchanged at 2026.1.4.

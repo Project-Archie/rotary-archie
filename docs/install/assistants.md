@@ -5,6 +5,7 @@ Archie is a skill that you add to the AI assistant you already use. Setup takes 
 - **Claude:** add Archie from GitHub, with no file to download. Go to [Claude](#claude) below.
 - **ChatGPT desktop app:** add Archie from GitHub the same way. Go to [ChatGPT](#chatgpt) below.
 - **ChatGPT on the web, and Grok:** upload one file, `rotary-archie.zip`, using the three steps below. This works on Claude too.
+- **ChatGPT, Archie and its companions together:** one plugin file adds Archie, Rotary Brand Voice, Rotary Design System and Archie Companion Builder (beta). Go to [One plugin with all four](#one-plugin-with-all-four) below.
 
 If you run an AI agent in a terminal window instead, see cli.md.
 
@@ -80,6 +81,21 @@ Added this way, Archie works in Codex inside the desktop app. To use Archie in o
 6. Confirm **Rotary Archie** appears under **Installed**. On a work workspace, leave it personal; do not share it to your workspace unless your administrator asks.
 
 **Use Work mode.** At the top of a new conversation, ChatGPT shows a toggle with **Chat** and **Work**. Switch it to **Work** before you ask a Rotary question. In our tests, ChatGPT used Archie only in Work mode; in Chat mode it answered from the web, with no citation, and got a Rotary rule wrong. To call Archie directly, type `/` while in Work mode and choose **Rotary Archie** under **Skills**. Even in Work mode, ChatGPT may add a web source beside Archie's answer. Trust an answer when it names a Rotary document and section.
+
+### One plugin with all four
+
+`rotary-archie-suite.zip` holds Archie, Rotary Brand Voice, Rotary Design System and Archie Companion Builder (beta) as one ChatGPT plugin, so a single upload adds all four.
+
+1. Download the file: https://project-archie.github.io/rotary-archie/downloads/rotary-archie-suite.zip. Leave it zipped.
+2. At https://chatgpt.com, click **Plugins** in the left sidebar, then **Add**, then **Upload plugin archive**.
+3. Choose `rotary-archie-suite.zip` and click **Add plugin**.
+4. Confirm **Rotary Archie Suite** opens with four skills listed.
+
+If you uploaded `rotary-archie.zip` under **Skills** before, delete that copy so that you do not have two copies of Archie.
+
+To update, download the file again. In **Plugins**, open **Rotary Archie Suite**, click **...**, then **Edit**. On the edit page, click the **...** beside **Save and publish**, choose **Upload new version**, and pick the new file. Clicking **Add** a second time does not work: ChatGPT refuses a second plugin with the same name.
+
+Archie answers in **Work** mode here too.
 
 ## Grok
 
